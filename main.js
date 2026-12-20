@@ -11,3 +11,19 @@ function clickcookie() {
     console.log(counter);
     count.textContent = counter;
 }
+
+const betterClicks = document.getElementById("betterClicks");
+const autoClicks = document.getElementById("autoClicks");
+
+let betterClicksCost = 15;
+let autoClicksCost = 15;
+
+betterClicks.addEventListener("click", buyBetterClicks);
+
+function buyBetterClicks(){
+    if (counter >= betterClicksCost){
+        count_multiplier  += 2;
+        counter -= betterClicksCost;
+        betterClicksCost *= 5;
+    }
+}
