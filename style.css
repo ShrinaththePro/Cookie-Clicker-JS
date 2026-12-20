@@ -1,0 +1,13 @@
+html{
+    background-color:blue;
+}
+
+#cookie{
+    margin-right:auto;
+    height:500px;
+    width:500px;
+}
+
+#cookie:hover{
+    cursor:pointer;
+}
