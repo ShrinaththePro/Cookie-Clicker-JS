@@ -24,6 +24,7 @@ function buyBetterClicks(){
     if (counter >= betterClicksCost){
         count_multiplier  += 2;
         counter -= betterClicksCost;
+        count.textContent = counter;
         betterClicksCost *= 5;
     }
 }

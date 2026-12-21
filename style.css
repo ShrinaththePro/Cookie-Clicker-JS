@@ -2,9 +2,25 @@ html{
     background-color:blue;
 }
 
+.game{
+    display:grid;
+    grid-template-areas:
+        "cookieArea  videoArea upgradesArea"
+}
+
+.cookieArea{
+    grid-area:cookieArea;
+}
+
+.upgradesArea{
+    grid-area:upgradesArea;
+}
+
+.videoArea{
+    grid-area:videaArea;
+}
 
 #cookie{
-    margin-right:auto;
     height:500px;
     width:500px;
 }
