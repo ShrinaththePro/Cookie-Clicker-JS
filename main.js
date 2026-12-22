@@ -28,3 +28,7 @@ function buyBetterClicks(){
         betterClicksCost *= 5;
     }
 }
+
+/*
+create game object, make game mechanics and stuff constructors. including png and styling.
+*/

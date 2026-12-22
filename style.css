@@ -5,19 +5,22 @@ html{
 .game{
     display:grid;
     grid-template-areas:
-        "cookieArea  videoArea upgradesArea"
+        "cookieArea  videoArea upgradesArea";
 }
 
 .cookieArea{
-    grid-area:cookieArea;
+    grid-area: cookieArea;
+    border: 40px solid green;
 }
 
 .upgradesArea{
-    grid-area:upgradesArea;
+    grid-area: upgradesArea;
+    border: 40px solid green;
 }
 
 .videoArea{
-    grid-area:videaArea;
+    grid-area: videoArea;
+    border: 40px solid green;
 }
 
 #cookie{
