@@ -22,13 +22,23 @@ betterClicks.addEventListener("click", buyBetterClicks);
 
 function buyBetterClicks(){
     if (counter >= betterClicksCost){
-        count_multiplier  += 2;
+        count_multiplier  += 1;
         counter -= betterClicksCost;
         count.textContent = counter;
-        betterClicksCost *= 5;
+        betterClicksCost *= 1.15;
     }
 }
 
 /*
-create game object, make game mechanics and stuff constructors. including png and styling.
+create game object, make game mechanics and stuff constructors. including png and styling. + Ascension to new style which will be harder.
 */
+
+
+class upgrade{
+    constructor(effect, startingPrice){
+        this.effect = effect;
+        this.startingPrice = startingPrice;
+    }
+}
+
+const betterClick = new upgrade(buyBetterClicks, 15)
