@@ -12,35 +12,26 @@ function clickcookie() {
     count.textContent = counter;
 }
 
-//const betterClicks = 
-const autoClicks = document.getElementById("autoClicks");
 
-let betterClicksCost = 15;
-let autoClicksCost = 15;
-
-//betterClicks.addEventListener("click", buyBetterClicks);
 
 function buyBetterClicks(){
-    if (counter >= betterClicksCost){
+    if (counter >= betterClick.startingPrice){
+        betterClick.startingPrice = Math.ceil(betterClick.startingPrice);
         count_multiplier  += 1;
-        counter -= betterClicksCost;
+        counter -= betterClick.startingPrice;
         count.textContent = counter;
-        betterClicksCost *= 1.15;
+        betterClick.startingPrice *= 1.15;
     }
 }
 
-/*
-create game object, make game mechanics and stuff constructors. including png and styling. + Ascension to new style which will be harder.
-*/
-
-
 class upgrade{
     constructor(effect, startingPrice, element){
-        this.effect = effect;
         this.startingPrice = startingPrice;
-        this.element = element
         element.addEventListener("click", effect)
     }
 }
 
 const betterClick = new upgrade(buyBetterClicks, 15, document.getElementById("betterClicks"));
+
+//Maybe what I can do is feed the startingPrice into the function?
+//Prob have to make it so it creates a new button in the upgrade system too.
