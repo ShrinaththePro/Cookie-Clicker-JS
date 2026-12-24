@@ -12,13 +12,13 @@ function clickcookie() {
     count.textContent = counter;
 }
 
-const betterClicks = document.getElementById("betterClicks");
+//const betterClicks = 
 const autoClicks = document.getElementById("autoClicks");
 
 let betterClicksCost = 15;
 let autoClicksCost = 15;
 
-betterClicks.addEventListener("click", buyBetterClicks);
+//betterClicks.addEventListener("click", buyBetterClicks);
 
 function buyBetterClicks(){
     if (counter >= betterClicksCost){
@@ -35,10 +35,12 @@ create game object, make game mechanics and stuff constructors. including png an
 
 
 class upgrade{
-    constructor(effect, startingPrice){
+    constructor(effect, startingPrice, element){
         this.effect = effect;
         this.startingPrice = startingPrice;
+        this.element = element
+        element.addEventListener("click", effect)
     }
 }
 
-const betterClick = new upgrade(buyBetterClicks, 15)
+const betterClick = new upgrade(buyBetterClicks, 15, document.getElementById("betterClicks"));
